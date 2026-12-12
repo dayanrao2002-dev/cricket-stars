@@ -1,0 +1,1486 @@
+{
+ "updated": "2026-12-12",
+ "source": "OpenCricket API",
+ "players": [
+  {
+   "id": "player_cs_ba607b88",
+   "name": "Virat Kohli",
+   "full_name": "Virat Kohli",
+   "country": "India",
+   "role": "Batter",
+   "matches": 842,
+   "first_date": "2008-04-18",
+   "last_date": "2026-11-15",
+   "teams": [
+    "India",
+    "Royal Challengers Bangalore",
+    "Royal Challengers Bengaluru"
+   ],
+   "totals": {
+    "runs": 37608,
+    "wickets": 13,
+    "hundreds": 94,
+    "fifties": 214
+   },
+   "formats": {
+    "Test": {
+     "batting": {
+      "matches": 123,
+      "innings": 210,
+      "not_outs": 13,
+      "runs": 9230,
+      "balls": 16608,
+      "fours": 1027,
+      "sixes": 30,
+      "fifties": 31,
+      "hundreds": 30,
+      "ducks": 15,
+      "highest": {
+       "runs": 254,
+       "balls": 336,
+       "out": false,
+       "match_id": "match_cs_1187008",
+       "date": "2019-10-10"
+      },
+      "average": 46.85,
+      "strike_rate": 55.58
+     },
+     "bowling": {
+      "innings": 11,
+      "balls": 175,
+      "runs": 84,
+      "wickets": 0,
+      "maidens": 2,
+      "dots": 128,
+      "five_wickets": 0,
+      "best": {
+       "wickets": 0,
+       "runs": 0,
+       "match_id": "match_cs_903609",
+       "date": "2015-12-03"
+      },
+      "overs": "29.1",
+      "average": null,
+      "economy": 2.88,
+      "strike_rate": null
+     }
+    },
+    "ODI": {
+     "batting": {
+      "matches": 318,
+      "innings": 307,
+      "not_outs": 47,
+      "runs": 15073,
+      "balls": 15961,
+      "fours": 1405,
+      "sixes": 182,
+      "fifties": 78,
+      "hundreds": 55,
+      "ducks": 20,
+      "highest": {
+       "runs": 183,
+       "balls": 148,
+       "out": true,
+       "match_id": "match_cs_535798",
+       "date": "2012-03-18"
+      },
+      "average": 57.97,
+      "strike_rate": 94.44
+     },
+     "bowling": {
+      "innings": 50,
+      "balls": 662,
+      "runs": 680,
+      "wickets": 5,
+      "maidens": 1,
+      "dots": 239,
+      "five_wickets": 0,
+      "best": {
+       "wickets": 1,
+       "runs": 13,
+       "match_id": "match_cs_1384436",
+       "date": "2023-11-12"
+      },
+      "overs": "110.2",
+      "average": 136,
+      "economy": 6.16,
+      "strike_rate": 132.4
+     }
+    },
+    "T20": {
+     "batting": {
+      "matches": 400,
+      "innings": 387,
+      "not_outs": 74,
+      "runs": 13299,
+      "balls": 9841,
+      "fours": 1192,
+      "sixes": 431,
+      "fifties": 105,
+      "hundreds": 9,
+      "ducks": 18,
+      "highest": {
+       "runs": 113,
+       "balls": 72,
+       "out": false,
+       "match_id": "match_cs_1422137",
+       "date": "2024-04-06"
+      },
+      "average": 42.49,
+      "strike_rate": 135.14
+     },
+     "bowling": {
+      "innings": 39,
+      "balls": 403,
+      "runs": 572,
+      "wickets": 8,
+      "maidens": 0,
+      "dots": 93,
+      "five_wickets": 0,
+      "best": {
+       "wickets": 2,
+       "runs": 25,
+       "match_id": "match_cs_336002",
+       "date": "2008-05-25"
+      },
+      "overs": "67.1",
+      "average": 71.5,
+      "economy": 8.52,
+      "strike_rate": 50.38
+     }
+    }
+   }
+  },
+  {
+   "id": "player_cs_740742ef",
+   "name": "Rohit Sharma",
+   "full_name": "Rohit Sharma",
+   "country": "India",
+   "role": "Batter",
+   "matches": 789,
+   "first_date": "2007-06-23",
+   "last_date": "2026-11-15",
+   "teams": [
+    "India",
+    "Mumbai Indians",
+    "Deccan Chargers"
+   ],
+   "totals": {
+    "runs": 27444,
+    "wickets": 27,
+    "hundreds": 52,
+    "fifties": 159
+   },
+   "formats": {
+    "Test": {
+     "batting": {
+      "matches": 67,
+      "innings": 116,
+      "not_outs": 10,
+      "runs": 4301,
+      "balls": 7538,
+      "fours": 473,
+      "sixes": 88,
+      "fifties": 18,
+      "hundreds": 12,
+      "ducks": 6,
+      "highest": {
+       "runs": 212,
+       "balls": 255,
+       "out": true,
+       "match_id": "match_cs_1187009",
+       "date": "2019-10-19"
+      },
+      "average": 40.58,
+      "strike_rate": 57.06
+     },
+     "bowling": {
+      "innings": 16,
+      "balls": 383,
+      "runs": 224,
+      "wickets": 2,
+      "maidens": 5,
+      "dots": 246,
+      "five_wickets": 0,
+      "best": {
+       "wickets": 1,
+       "runs": 26,
+       "match_id": "match_cs_667715",
+       "date": "2014-07-27"
+      },
+      "overs": "63.5",
+      "average": 112,
+      "economy": 3.51,
+      "strike_rate": 191.5
+     }
+    },
+    "ODI": {
+     "batting": {
+      "matches": 288,
+      "innings": 280,
+      "not_outs": 35,
+      "runs": 11787,
+      "balls": 12721,
+      "fours": 1111,
+      "sixes": 371,
+      "fifties": 61,
+      "hundreds": 34,
+      "ducks": 18,
+      "highest": {
+       "runs": 264,
+       "balls": 173,
+       "out": true,
+       "match_id": "match_cs_792295",
+       "date": "2014-11-13"
+      },
+      "average": 48.11,
+      "strike_rate": 92.66
+     },
+     "bowling": {
+      "innings": 40,
+      "balls": 610,
+      "runs": 533,
+      "wickets": 9,
+      "maidens": 2,
+      "dots": 234,
+      "five_wickets": 0,
+      "best": {
+       "wickets": 2,
+       "runs": 27,
+       "match_id": "match_cs_377314",
+       "date": "2009-06-28"
+      },
+      "overs": "101.4",
+      "average": 59.22,
+      "economy": 5.24,
+      "strike_rate": 67.78
+     }
+    },
+    "T20": {
+     "batting": {
+      "matches": 434,
+      "innings": 421,
+      "not_outs": 48,
+      "runs": 11356,
+      "balls": 8384,
+      "fours": 1024,
+      "sixes": 517,
+      "fifties": 80,
+      "hundreds": 6,
+      "ducks": 29,
+      "highest": {
+       "runs": 118,
+       "balls": 43,
+       "out": true,
+       "match_id": "match_cs_1122730",
+       "date": "2017-12-22"
+      },
+      "average": 30.45,
+      "strike_rate": 135.45
+     },
+     "bowling": {
+      "innings": 40,
+      "balls": 401,
+      "runs": 556,
+      "wickets": 16,
+      "maidens": 0,
+      "dots": 95,
+      "five_wickets": 0,
+      "best": {
+       "wickets": 4,
+       "runs": 6,
+       "match_id": "match_cs_392212",
+       "date": "2009-05-06"
+      },
+      "overs": "66.5",
+      "average": 34.75,
+      "economy": 8.32,
+      "strike_rate": 25.06
+     }
+    }
+   }
+  },
+  {
+   "id": "player_cs_8a75e999",
+   "name": "Babar Azam",
+   "full_name": "Babar Azam",
+   "country": "Pakistan",
+   "role": "Batter",
+   "matches": 533,
+   "first_date": "2015-05-31",
+   "last_date": "2026-12-06",
+   "teams": [
+    "Pakistan",
+    "Karachi Kings",
+    "Peshawar Zalmi"
+   ],
+   "totals": {
+    "runs": 22506,
+    "wickets": 2,
+    "hundreds": 40,
+    "fifties": 160
+   },
+   "formats": {
+    "Test": {
+     "batting": {
+      "matches": 68,
+      "innings": 125,
+      "not_outs": 11,
+      "runs": 4863,
+      "balls": 8729,
+      "fours": 581,
+      "sixes": 28,
+      "fifties": 35,
+      "hundreds": 9,
+      "ducks": 8,
+      "highest": {
+       "runs": 196,
+       "balls": 425,
+       "out": true,
+       "match_id": "match_cs_1288311",
+       "date": "2022-03-12"
+      },
+      "average": 42.66,
+      "strike_rate": 55.71
+     },
+     "bowling": {
+      "innings": 9,
+      "balls": 96,
+      "runs": 46,
+      "wickets": 2,
+      "maidens": 2,
+      "dots": 63,
+      "five_wickets": 0,
+      "best": {
+       "wickets": 1,
+       "runs": 1,
+       "match_id": "match_cs_1277978",
+       "date": "2021-12-04"
+      },
+      "overs": "16",
+      "average": 23,
+      "economy": 2.88,
+      "strike_rate": 48
+     }
+    },
+    "ODI": {
+     "batting": {
+      "matches": 142,
+      "innings": 139,
+      "not_outs": 16,
+      "runs": 6446,
+      "balls": 7419,
+      "fours": 604,
+      "sixes": 66,
+      "fifties": 34,
+      "hundreds": 20,
+      "ducks": 5,
+      "highest": {
+       "runs": 158,
+       "balls": 139,
+       "out": true,
+       "match_id": "match_cs_1239539",
+       "date": "2021-07-13"
+      },
+      "average": 52.41,
+      "strike_rate": 86.89
+     },
+     "bowling": {
+      "innings": 0,
+      "balls": 0,
+      "runs": 0,
+      "wickets": 0,
+      "maidens": 0,
+      "dots": 0,
+      "five_wickets": 0,
+      "best": null,
+      "overs": "0",
+      "average": null,
+      "economy": null,
+      "strike_rate": null
+     }
+    },
+    "T20": {
+     "batting": {
+      "matches": 322,
+      "innings": 312,
+      "not_outs": 42,
+      "runs": 11157,
+      "balls": 8638,
+      "fours": 1173,
+      "sixes": 209,
+      "fifties": 91,
+      "hundreds": 11,
+      "ducks": 23,
+      "highest": {
+       "runs": 122,
+       "balls": 59,
+       "out": true,
+       "match_id": "match_cs_1251577",
+       "date": "2021-04-14"
+      },
+      "average": 41.32,
+      "strike_rate": 129.16
+     },
+     "bowling": {
+      "innings": 0,
+      "balls": 0,
+      "runs": 0,
+      "wickets": 0,
+      "maidens": 0,
+      "dots": 0,
+      "five_wickets": 0,
+      "best": null,
+      "overs": "0",
+      "average": null,
+      "economy": null,
+      "strike_rate": null
+     }
+    }
+   }
+  },
+  {
+   "id": "player_cs_a343262c",
+   "name": "Joe Root",
+   "full_name": "Joe Root",
+   "country": "England",
+   "role": "All-rounder",
+   "matches": 517,
+   "first_date": "2012-12-13",
+   "last_date": "2026-11-18",
+   "teams": [
+    "England",
+    "Yorkshire",
+    "Trent Rockets"
+   ],
+   "totals": {
+    "runs": 27644,
+    "wickets": 161,
+    "hundreds": 66,
+    "fifties": 153
+   },
+   "formats": {
+    "Test": {
+     "batting": {
+      "matches": 169,
+      "innings": 309,
+      "not_outs": 26,
+      "runs": 14278,
+      "balls": 24783,
+      "fours": 1536,
+      "sixes": 46,
+      "fifties": 69,
+      "hundreds": 41,
+      "ducks": 15,
+      "highest": {
+       "runs": 262,
+       "balls": 375,
+       "out": true,
+       "match_id": "match_cs_1442215",
+       "date": "2024-10-07"
+      },
+      "average": 50.45,
+      "strike_rate": 57.61
+     },
+     "bowling": {
+      "innings": 170,
+      "balls": 6332,
+      "runs": 3559,
+      "wickets": 74,
+      "maidens": 165,
+      "dots": 4403,
+      "five_wickets": 1,
+      "best": {
+       "wickets": 5,
+       "runs": 8,
+       "match_id": "match_cs_1243386",
+       "date": "2021-02-24"
+      },
+      "overs": "1055.2",
+      "average": 48.09,
+      "economy": 3.37,
+      "strike_rate": 85.57
+     }
+    },
+    "ODI": {
+     "batting": {
+      "matches": 196,
+      "innings": 186,
+      "not_outs": 28,
+      "runs": 7853,
+      "balls": 9005,
+      "fours": 642,
+      "sixes": 52,
+      "fifties": 49,
+      "hundreds": 19,
+      "ducks": 9,
+      "highest": {
+       "runs": 166,
+       "balls": 139,
+       "out": false,
+       "match_id": "match_cs_1448344",
+       "date": "2025-06-01"
+      },
+      "average": 49.7,
+      "strike_rate": 87.21
+     },
+     "bowling": {
+      "innings": 81,
+      "balls": 1776,
+      "runs": 1764,
+      "wickets": 31,
+      "maidens": 2,
+      "dots": 691,
+      "five_wickets": 0,
+      "best": {
+       "wickets": 3,
+       "runs": 52,
+       "match_id": "match_cs_1029003",
+       "date": "2017-05-07"
+      },
+      "overs": "296",
+      "average": 56.9,
+      "economy": 5.96,
+      "strike_rate": 57.29
+     }
+    },
+    "T20": {
+     "batting": {
+      "matches": 116,
+      "innings": 109,
+      "not_outs": 22,
+      "runs": 3046,
+      "balls": 2333,
+      "fours": 302,
+      "sixes": 59,
+      "fifties": 21,
+      "hundreds": 0,
+      "ducks": 5,
+      "highest": {
+       "runs": 92,
+       "balls": 51,
+       "out": false,
+       "match_id": "match_cs_947143",
+       "date": "2016-06-03"
+      },
+      "average": 35.01,
+      "strike_rate": 130.56
+     },
+     "bowling": {
+      "innings": 45,
+      "balls": 621,
+      "runs": 827,
+      "wickets": 33,
+      "maidens": 0,
+      "dots": 179,
+      "five_wickets": 0,
+      "best": {
+       "wickets": 2,
+       "runs": 7,
+       "match_id": "match_cs_1207714",
+       "date": "2020-08-30"
+      },
+      "overs": "103.3",
+      "average": 25.06,
+      "economy": 7.99,
+      "strike_rate": 18.82
+     }
+    }
+   }
+  },
+  {
+   "id": "player_cs_d027ba9f",
+   "name": "Kane Williamson",
+   "full_name": "Kane Williamson",
+   "country": "New Zealand",
+   "role": "Batter",
+   "matches": 556,
+   "first_date": "2010-08-10",
+   "last_date": "2026-06-04",
+   "teams": [
+    "New Zealand",
+    "Sunrisers Hyderabad",
+    "Yorkshire"
+   ],
+   "totals": {
+    "runs": 24794,
+    "wickets": 82,
+    "hundreds": 51,
+    "fifties": 141
+   },
+   "formats": {
+    "Test": {
+     "batting": {
+      "matches": 110,
+      "innings": 195,
+      "not_outs": 19,
+      "runs": 9515,
+      "balls": 18306,
+      "fours": 1063,
+      "sixes": 28,
+      "fifties": 38,
+      "hundreds": 33,
+      "ducks": 12,
+      "highest": {
+       "runs": 251,
+       "balls": 412,
+       "out": true,
+       "match_id": "match_cs_1233957",
+       "date": "2020-12-03"
+      },
+      "average": 54.06,
+      "strike_rate": 51.98
+     },
+     "bowling": {
+      "innings": 67,
+      "balls": 2151,
+      "runs": 1207,
+      "wickets": 30,
+      "maidens": 48,
+      "dots": 1458,
+      "five_wickets": 0,
+      "best": {
+       "wickets": 4,
+       "runs": 44,
+       "match_id": "match_cs_569245",
+       "date": "2013-03-22"
+      },
+      "overs": "358.3",
+      "average": 40.23,
+      "economy": 3.37,
+      "strike_rate": 71.7
+     }
+    },
+    "ODI": {
+     "batting": {
+      "matches": 173,
+      "innings": 165,
+      "not_outs": 17,
+      "runs": 7145,
+      "balls": 8749,
+      "fours": 654,
+      "sixes": 60,
+      "fifties": 46,
+      "hundreds": 15,
+      "ducks": 6,
+      "highest": {
+       "runs": 148,
+       "balls": 154,
+       "out": true,
+       "match_id": "match_cs_1144511",
+       "date": "2019-06-22"
+      },
+      "average": 48.28,
+      "strike_rate": 81.67
+     },
+     "bowling": {
+      "innings": 65,
+      "balls": 1467,
+      "runs": 1310,
+      "wickets": 37,
+      "maidens": 2,
+      "dots": 621,
+      "five_wickets": 0,
+      "best": {
+       "wickets": 4,
+       "runs": 22,
+       "match_id": "match_cs_567358",
+       "date": "2013-01-19"
+      },
+      "overs": "244.3",
+      "average": 35.41,
+      "economy": 5.36,
+      "strike_rate": 39.65
+     }
+    },
+    "T20": {
+     "batting": {
+      "matches": 242,
+      "innings": 235,
+      "not_outs": 40,
+      "runs": 6612,
+      "balls": 5286,
+      "fours": 610,
+      "sixes": 177,
+      "fifties": 47,
+      "hundreds": 0,
+      "ducks": 7,
+      "highest": {
+       "runs": 95,
+       "balls": 48,
+       "out": true,
+       "match_id": "match_cs_1187679",
+       "date": "2020-01-29"
+      },
+      "average": 33.91,
+      "strike_rate": 125.09
+     },
+     "bowling": {
+      "innings": 18,
+      "balls": 196,
+      "runs": 257,
+      "wickets": 10,
+      "maidens": 0,
+      "dots": 65,
+      "five_wickets": 0,
+      "best": {
+       "wickets": 2,
+       "runs": 16,
+       "match_id": "match_cs_1019981",
+       "date": "2017-01-06"
+      },
+      "overs": "32.4",
+      "average": 25.7,
+      "economy": 7.87,
+      "strike_rate": 19.6
+     }
+    }
+   }
+  },
+  {
+   "id": "player_cs_462411b3",
+   "name": "Jasprit Bumrah",
+   "full_name": "Jasprit Bumrah",
+   "country": "India",
+   "role": "Bowler",
+   "matches": 404,
+   "first_date": "2013-04-04",
+   "last_date": "2026-11-27",
+   "teams": [
+    "India",
+    "Mumbai Indians",
+    "Gujarat"
+   ],
+   "totals": {
+    "runs": 558,
+    "wickets": 706,
+    "hundreds": 0,
+    "fifties": 0
+   },
+   "formats": {
+    "Test": {
+     "batting": {
+      "matches": 54,
+      "innings": 80,
+      "not_outs": 27,
+      "runs": 359,
+      "balls": 865,
+      "fours": 40,
+      "sixes": 11,
+      "fifties": 0,
+      "hundreds": 0,
+      "ducks": 28,
+      "highest": {
+       "runs": 34,
+       "balls": 64,
+       "out": false,
+       "match_id": "match_cs_1239544",
+       "date": "2021-08-12"
+      },
+      "average": 6.77,
+      "strike_rate": 41.5
+     },
+     "bowling": {
+      "innings": 103,
+      "balls": 10577,
+      "runs": 4863,
+      "wickets": 241,
+      "maidens": 420,
+      "dots": 8201,
+      "five_wickets": 16,
+      "best": {
+       "wickets": 6,
+       "runs": 27,
+       "match_id": "match_cs_1188629",
+       "date": "2019-08-30"
+      },
+      "overs": "1762.5",
+      "average": 20.18,
+      "economy": 2.76,
+      "strike_rate": 43.89
+     }
+    },
+    "ODI": {
+     "batting": {
+      "matches": 89,
+      "innings": 26,
+      "not_outs": 14,
+      "runs": 110,
+      "balls": 171,
+      "fours": 13,
+      "sixes": 2,
+      "fifties": 0,
+      "hundreds": 0,
+      "ducks": 5,
+      "highest": {
+       "runs": 20,
+       "balls": 13,
+       "out": false,
+       "match_id": "match_cs_1496580",
+       "date": "2026-07-16"
+      },
+      "average": 9.17,
+      "strike_rate": 64.33
+     },
+     "bowling": {
+      "innings": 88,
+      "balls": 4574,
+      "runs": 3507,
+      "wickets": 145,
+      "maidens": 56,
+      "dots": 2685,
+      "five_wickets": 2,
+      "best": {
+       "wickets": 6,
+       "runs": 19,
+       "match_id": "match_cs_1276907",
+       "date": "2022-07-12"
+      },
+      "overs": "762.2",
+      "average": 24.19,
+      "economy": 4.6,
+      "strike_rate": 31.54
+     }
+    },
+    "T20": {
+     "batting": {
+      "matches": 261,
+      "innings": 46,
+      "not_outs": 31,
+      "runs": 89,
+      "balls": 107,
+      "fours": 8,
+      "sixes": 1,
+      "fifties": 0,
+      "hundreds": 0,
+      "ducks": 9,
+      "highest": {
+       "runs": 16,
+       "balls": 11,
+       "out": false,
+       "match_id": "match_cs_1082647",
+       "date": "2017-05-16"
+      },
+      "average": 5.93,
+      "strike_rate": 83.18
+     },
+     "bowling": {
+      "innings": 259,
+      "balls": 5841,
+      "runs": 6853,
+      "wickets": 320,
+      "maidens": 21,
+      "dots": 2467,
+      "five_wickets": 2,
+      "best": {
+       "wickets": 5,
+       "runs": 10,
+       "match_id": "match_cs_1304102",
+       "date": "2022-05-09"
+      },
+      "overs": "973.3",
+      "average": 21.42,
+      "economy": 7.04,
+      "strike_rate": 18.25
+     }
+    }
+   }
+  },
+  {
+   "id": "player_cs_ded9240e",
+   "name": "Pat Cummins",
+   "full_name": "Anderson Cummins",
+   "country": "Australia",
+   "role": "All-rounder",
+   "matches": 328,
+   "first_date": "2011-10-13",
+   "last_date": "2026-10-27",
+   "teams": [
+    "Australia",
+    "Sunrisers Hyderabad",
+    "Kolkata Knight Riders"
+   ],
+   "totals": {
+    "runs": 3291,
+    "wickets": 649,
+    "hundreds": 0,
+    "fifties": 6
+   },
+   "formats": {
+    "Test": {
+     "batting": {
+      "matches": 77,
+      "innings": 116,
+      "not_outs": 14,
+      "runs": 1681,
+      "balls": 3595,
+      "fours": 163,
+      "sixes": 39,
+      "fifties": 3,
+      "hundreds": 0,
+      "ducks": 15,
+      "highest": {
+       "runs": 64,
+       "balls": 73,
+       "out": false,
+       "match_id": "match_cs_1375846",
+       "date": "2024-01-25"
+      },
+      "average": 16.48,
+      "strike_rate": 46.76
+     },
+     "bowling": {
+      "innings": 142,
+      "balls": 15259,
+      "runs": 7384,
+      "wickets": 328,
+      "maidens": 550,
+      "dots": 11602,
+      "five_wickets": 14,
+      "best": {
+       "wickets": 6,
+       "runs": 23,
+       "match_id": "match_cs_1145000",
+       "date": "2019-01-24"
+      },
+      "overs": "2543.1",
+      "average": 22.51,
+      "economy": 2.9,
+      "strike_rate": 46.52
+     }
+    },
+    "ODI": {
+     "batting": {
+      "matches": 89,
+      "innings": 59,
+      "not_outs": 21,
+      "runs": 536,
+      "balls": 641,
+      "fours": 44,
+      "sixes": 12,
+      "fifties": 0,
+      "hundreds": 0,
+      "ducks": 8,
+      "highest": {
+       "runs": 37,
+       "balls": 14,
+       "out": true,
+       "match_id": "match_cs_1384418",
+       "date": "2023-10-28"
+      },
+      "average": 14.11,
+      "strike_rate": 83.62
+     },
+     "bowling": {
+      "innings": 89,
+      "balls": 4615,
+      "runs": 4046,
+      "wickets": 140,
+      "maidens": 46,
+      "dots": 2564,
+      "five_wickets": 1,
+      "best": {
+       "wickets": 5,
+       "runs": 70,
+       "match_id": "match_cs_1168245",
+       "date": "2019-03-10"
+      },
+      "overs": "769.1",
+      "average": 28.9,
+      "economy": 5.26,
+      "strike_rate": 32.96
+     }
+    },
+    "T20": {
+     "batting": {
+      "matches": 156,
+      "innings": 93,
+      "not_outs": 38,
+      "runs": 991,
+      "balls": 693,
+      "fours": 62,
+      "sixes": 62,
+      "fifties": 3,
+      "hundreds": 0,
+      "ducks": 7,
+      "highest": {
+       "runs": 66,
+       "balls": 34,
+       "out": false,
+       "match_id": "match_cs_1254072",
+       "date": "2021-04-21"
+      },
+      "average": 18.02,
+      "strike_rate": 143
+     },
+     "bowling": {
+      "innings": 156,
+      "balls": 3481,
+      "runs": 4882,
+      "wickets": 170,
+      "maidens": 7,
+      "dots": 1308,
+      "five_wickets": 0,
+      "best": {
+       "wickets": 4,
+       "runs": 34,
+       "match_id": "match_cs_1216530",
+       "date": "2020-11-01"
+      },
+      "overs": "580.1",
+      "average": 28.72,
+      "economy": 8.41,
+      "strike_rate": 20.48
+     }
+    }
+   }
+  },
+  {
+   "id": "player_cs_e087956b",
+   "name": "Ben Stokes",
+   "full_name": "Ben Stokes",
+   "country": "England",
+   "role": "All-rounder",
+   "matches": 401,
+   "first_date": "2011-08-25",
+   "last_date": "2026-09-15",
+   "teams": [
+    "England",
+    "Durham",
+    "Rajasthan Royals"
+   ],
+   "totals": {
+    "runs": 15022,
+    "wickets": 519,
+    "hundreds": 25,
+    "fifties": 79
+   },
+   "formats": {
+    "Test": {
+     "batting": {
+      "matches": 122,
+      "innings": 220,
+      "not_outs": 9,
+      "runs": 7273,
+      "balls": 12427,
+      "fours": 833,
+      "sixes": 138,
+      "fifties": 37,
+      "hundreds": 14,
+      "ducks": 18,
+      "highest": {
+       "runs": 258,
+       "balls": 198,
+       "out": true,
+       "match_id": "match_cs_800463",
+       "date": "2016-01-02"
+      },
+      "average": 34.47,
+      "strike_rate": 58.53
+     },
+     "bowling": {
+      "innings": 182,
+      "balls": 14085,
+      "runs": 7808,
+      "wickets": 252,
+      "maidens": 399,
+      "dots": 10323,
+      "five_wickets": 6,
+      "best": {
+       "wickets": 6,
+       "runs": 22,
+       "match_id": "match_cs_1031663",
+       "date": "2017-09-07"
+      },
+      "overs": "2347.3",
+      "average": 30.98,
+      "economy": 3.33,
+      "strike_rate": 55.89
+     }
+    },
+    "ODI": {
+     "batting": {
+      "matches": 113,
+      "innings": 98,
+      "not_outs": 15,
+      "runs": 3461,
+      "balls": 3613,
+      "fours": 282,
+      "sixes": 109,
+      "fifties": 24,
+      "hundreds": 5,
+      "ducks": 7,
+      "highest": {
+       "runs": 182,
+       "balls": 124,
+       "out": true,
+       "match_id": "match_cs_1336054",
+       "date": "2023-09-13"
+      },
+      "average": 41.7,
+      "strike_rate": 95.79
+     },
+     "bowling": {
+      "innings": 87,
+      "balls": 3086,
+      "runs": 3125,
+      "wickets": 74,
+      "maidens": 8,
+      "dots": 1339,
+      "five_wickets": 1,
+      "best": {
+       "wickets": 5,
+       "runs": 61,
+       "match_id": "match_cs_566945",
+       "date": "2013-09-16"
+      },
+      "overs": "514.2",
+      "average": 42.23,
+      "economy": 6.08,
+      "strike_rate": 41.7
+     }
+    },
+    "T20": {
+     "batting": {
+      "matches": 122,
+      "innings": 113,
+      "not_outs": 18,
+      "runs": 2323,
+      "balls": 1727,
+      "fours": 199,
+      "sixes": 91,
+      "fifties": 7,
+      "hundreds": 2,
+      "ducks": 6,
+      "highest": {
+       "runs": 107,
+       "balls": 60,
+       "out": false,
+       "match_id": "match_cs_1216541",
+       "date": "2020-10-25"
+      },
+      "average": 24.45,
+      "strike_rate": 134.51
+     },
+     "bowling": {
+      "innings": 97,
+      "balls": 1629,
+      "runs": 2357,
+      "wickets": 76,
+      "maidens": 3,
+      "dots": 541,
+      "five_wickets": 0,
+      "best": {
+       "wickets": 4,
+       "runs": 16,
+       "match_id": "match_cs_1127493",
+       "date": "2018-07-20"
+      },
+      "overs": "271.3",
+      "average": 31.01,
+      "economy": 8.68,
+      "strike_rate": 21.43
+     }
+    }
+   }
+  },
+  {
+   "id": "player_cs_e62dd25d",
+   "name": "Kagiso Rabada",
+   "full_name": "Kagiso Rabada",
+   "country": "South Africa",
+   "role": "Bowler",
+   "matches": 437,
+   "first_date": "2014-11-05",
+   "last_date": "2026-11-23",
+   "teams": [
+    "South Africa",
+    "Delhi Capitals",
+    "MI Cape Town"
+   ],
+   "totals": {
+    "runs": 2166,
+    "wickets": 852,
+    "hundreds": 0,
+    "fifties": 2
+   },
+   "formats": {
+    "Test": {
+     "batting": {
+      "matches": 77,
+      "innings": 114,
+      "not_outs": 22,
+      "runs": 1176,
+      "balls": 2240,
+      "fours": 149,
+      "sixes": 22,
+      "fifties": 2,
+      "hundreds": 0,
+      "ducks": 23,
+      "highest": {
+       "runs": 72,
+       "balls": 93,
+       "out": true,
+       "match_id": "match_cs_1525662",
+       "date": "2026-11-15"
+      },
+      "average": 12.78,
+      "strike_rate": 52.5
+     },
+     "bowling": {
+      "innings": 142,
+      "balls": 14216,
+      "runs": 7918,
+      "wickets": 362,
+      "maidens": 466,
+      "dots": 10699,
+      "five_wickets": 18,
+      "best": {
+       "wickets": 7,
+       "runs": 112,
+       "match_id": "match_cs_800467",
+       "date": "2016-01-22"
+      },
+      "overs": "2369.2",
+      "average": 21.87,
+      "economy": 3.34,
+      "strike_rate": 39.27
+     }
+    },
+    "ODI": {
+     "batting": {
+      "matches": 103,
+      "innings": 45,
+      "not_outs": 18,
+      "runs": 401,
+      "balls": 507,
+      "fours": 30,
+      "sixes": 12,
+      "fifties": 0,
+      "hundreds": 0,
+      "ducks": 2,
+      "highest": {
+       "runs": 31,
+       "balls": 35,
+       "out": false,
+       "match_id": "match_cs_1144490",
+       "date": "2019-06-05"
+      },
+      "average": 14.85,
+      "strike_rate": 79.09
+     },
+     "bowling": {
+      "innings": 101,
+      "balls": 5285,
+      "runs": 4501,
+      "wickets": 164,
+      "maidens": 61,
+      "dots": 3086,
+      "five_wickets": 2,
+      "best": {
+       "wickets": 6,
+       "runs": 16,
+       "match_id": "match_cs_817207",
+       "date": "2015-07-10"
+      },
+      "overs": "880.5",
+      "average": 27.45,
+      "economy": 5.11,
+      "strike_rate": 32.23
+     }
+    },
+    "T20": {
+     "batting": {
+      "matches": 255,
+      "innings": 98,
+      "not_outs": 45,
+      "runs": 564,
+      "balls": 523,
+      "fours": 51,
+      "sixes": 20,
+      "fifties": 0,
+      "hundreds": 0,
+      "ducks": 15,
+      "highest": {
+       "runs": 44,
+       "balls": 39,
+       "out": true,
+       "match_id": "match_cs_1082614",
+       "date": "2017-04-22"
+      },
+      "average": 10.64,
+      "strike_rate": 107.84
+     },
+     "bowling": {
+      "innings": 253,
+      "balls": 5596,
+      "runs": 7726,
+      "wickets": 319,
+      "maidens": 11,
+      "dots": 2303,
+      "five_wickets": 0,
+      "best": {
+       "wickets": 4,
+       "runs": 21,
+       "match_id": "match_cs_1178395",
+       "date": "2019-04-07"
+      },
+      "overs": "932.4",
+      "average": 24.22,
+      "economy": 8.28,
+      "strike_rate": 17.54
+     }
+    }
+   }
+  },
+  {
+   "id": "player_cs_12b610c2",
+   "name": "Travis Head",
+   "full_name": "Travis Head",
+   "country": "Australia",
+   "role": "Batter",
+   "matches": 417,
+   "first_date": "2013-01-10",
+   "last_date": "2026-11-18",
+   "teams": [
+    "Australia",
+    "Adelaide Strikers",
+    "South Australia"
+   ],
+   "totals": {
+    "runs": 17698,
+    "wickets": 96,
+    "hundreds": 33,
+    "fifties": 92
+   },
+   "formats": {
+    "Test": {
+     "batting": {
+      "matches": 70,
+      "innings": 120,
+      "not_outs": 6,
+      "runs": 4863,
+      "balls": 7003,
+      "fours": 599,
+      "sixes": 41,
+      "fifties": 20,
+      "hundreds": 13,
+      "ducks": 7,
+      "highest": {
+       "runs": 175,
+       "balls": 219,
+       "out": true,
+       "match_id": "match_cs_1317485",
+       "date": "2022-12-08"
+      },
+      "average": 42.66,
+      "strike_rate": 69.44
+     },
+     "bowling": {
+      "innings": 46,
+      "balls": 1079,
+      "runs": 671,
+      "wickets": 16,
+      "maidens": 14,
+      "dots": 665,
+      "five_wickets": 0,
+      "best": {
+       "wickets": 4,
+       "runs": 10,
+       "match_id": "match_cs_1307301",
+       "date": "2022-06-29"
+      },
+      "overs": "179.5",
+      "average": 41.94,
+      "economy": 3.73,
+      "strike_rate": 67.44
+     }
+    },
+    "ODI": {
+     "batting": {
+      "matches": 86,
+      "innings": 83,
+      "not_outs": 6,
+      "runs": 3225,
+      "balls": 3042,
+      "fours": 379,
+      "sixes": 77,
+      "fifties": 17,
+      "hundreds": 8,
+      "ducks": 3,
+      "highest": {
+       "runs": 154,
+       "balls": 129,
+       "out": false,
+       "match_id": "match_cs_1385700",
+       "date": "2024-09-19"
+      },
+      "average": 41.88,
+      "strike_rate": 106.02
+     },
+     "bowling": {
+      "innings": 44,
+      "balls": 1221,
+      "runs": 1180,
+      "wickets": 29,
+      "maidens": 0,
+      "dots": 509,
+      "five_wickets": 0,
+      "best": {
+       "wickets": 4,
+       "runs": 28,
+       "match_id": "match_cs_1385704",
+       "date": "2024-09-29"
+      },
+      "overs": "203.3",
+      "average": 40.69,
+      "economy": 5.8,
+      "strike_rate": 42.1
+     }
+    },
+    "T20": {
+     "batting": {
+      "matches": 188,
+      "innings": 182,
+      "not_outs": 17,
+      "runs": 4962,
+      "balls": 3290,
+      "fours": 489,
+      "sixes": 233,
+      "fifties": 29,
+      "hundreds": 2,
+      "ducks": 9,
+      "highest": {
+       "runs": 102,
+       "balls": 41,
+       "out": true,
+       "match_id": "match_cs_1426268",
+       "date": "2024-04-15"
+      },
+      "average": 30.07,
+      "strike_rate": 150.82
+     },
+     "bowling": {
+      "innings": 46,
+      "balls": 461,
+      "runs": 666,
+      "wickets": 23,
+      "maidens": 0,
+      "dots": 125,
+      "five_wickets": 0,
+      "best": {
+       "wickets": 3,
+       "runs": 16,
+       "match_id": "match_cs_897757",
+       "date": "2016-01-18"
+      },
+      "overs": "76.5",
+      "average": 28.96,
+      "economy": 8.67,
+      "strike_rate": 20.04
+     }
+    }
+   }
+  }
+ ]
+}
